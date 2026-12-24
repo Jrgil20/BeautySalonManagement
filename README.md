@@ -4,6 +4,19 @@ Sistema web de gestión integral de insumos y operaciones para salones de bellez
 
 🔗 **Proyecto en Devpost:** [Glam Stock — Supply Management System](https://devpost.com/software/glam-stock-supply-management-system)
 
+> *"Glam Stock helps beauty salons track every drop of product used per service, revealing true profitability. Stop guessing if treatments make money - start maximizing profits!"*
+> — Resumen oficial en la [galería de Devpost](https://worldslargesthackathon.devpost.com/project-gallery?page=58)
+
+## Capturas
+
+### Página de inicio (Landing)
+
+![Landing page de Glam Stock](docs/screenshots/landing.png)
+
+### Panel principal (Dashboard en modo demo)
+
+![Dashboard de Glam Stock en modo demo](docs/screenshots/dashboard.png)
+
 ## Capacidades Principales
 
 Verificadas en la implementación actual (`src/components/`, `src/services/`, `src/contexts/`):
